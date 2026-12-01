@@ -38,7 +38,7 @@ Run the scripts from the folder that contains them.
 | 7 | `py final_eval.py` | `clean_emails_v3.csv`, `stylometric_features.csv` | `final_results.csv`, `ablation_results.csv` |
 | 8a | `py error_analysis.py` | `clean_emails_v3.csv`, `stylometric_features.csv` | `errors_for_reading.csv`, `random_correct_humans.csv` |
 | 8b | `py both_wrong.py` | `errors_for_reading.csv` | `both_wrong.csv` (emails that both models got wrong) |
-| 9 | `py make_figures.py` | `final_results.csv and ablation_results.csv` | the two figures of the results chapter |
+| 9 | `py make_figures.py` | `final_results.csv` , `ablation_results.csv` | the two figures of the results chapter |
 
 Step 7 gives the main results of the thesis and takes about four minutes.
 Steps 1 to 4 prepare the data, so they only need to run once.
